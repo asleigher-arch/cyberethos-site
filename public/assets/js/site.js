@@ -390,7 +390,7 @@
       ['Mosul', '38S LF 335 238'],
       ['Wilmington', '18S TC 287 911'],
       ['San Diego', '11S MS 849 197'],
-      ['Austin', '14R PU 209 490']
+      ['San Diego, CA', '11S MS 849 197']
     ];
     var cur = 0;
     var o = { p: 0 };
