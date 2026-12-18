@@ -1,0 +1,461 @@
+/* Khoshhachi legal pages. Scoped so the editorial homepage and /review stay untouched. */
+html:has(.khoshhachi),
+html:has(.khoshhachi) body {
+  background: #ece8df !important;
+  color: #101110;
+}
+
+.khoshhachi {
+  --ink: #101110;
+  --paper: #ece8df;
+  --muted: #b8b5ac;
+  --accent: #c0ab8e;
+  --body: #2e2f2c;
+  --quiet: #4b4a47;
+  --stroke: #75736e;
+  --line: rgba(16, 17, 16, 0.14);
+  --measure: 42rem;
+  --wash: color-mix(in srgb, var(--paper) 82%, var(--accent) 18%);
+  min-height: 100svh;
+  background: var(--paper);
+  color: var(--ink);
+  color-scheme: light;
+  font-family: Outfit, "Segoe UI", sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  text-rendering: optimizeLegibility;
+}
+
+.khoshhachi[data-lang="ar"] {
+  font-family: var(--font-naskh), "Noto Naskh Arabic", Outfit, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.95;
+}
+
+.khoshhachi[data-lang="ar"] .copy-en,
+.khoshhachi[data-lang="ar"] .en-only,
+.khoshhachi[data-lang="en"] .copy-ar,
+.khoshhachi[data-lang="en"] .ar-only {
+  display: none !important;
+}
+
+.khoshhachi * {
+  box-sizing: border-box;
+}
+
+.khoshhachi ::selection {
+  background: var(--accent);
+  color: var(--ink);
+}
+
+.khoshhachi :focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.khoshhachi-bar,
+.khoshhachi-main {
+  width: min(var(--measure), calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.skip {
+  position: absolute;
+  inset-inline-start: 16px;
+  top: 12px;
+  z-index: 30;
+  transform: translateY(-160%);
+  background: var(--ink);
+  color: var(--paper);
+  padding: 10px 14px;
+  text-decoration: none;
+}
+
+.skip:focus {
+  transform: none;
+}
+
+.khoshhachi-top {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(14px);
+}
+
+.top-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  padding-top: 22px;
+}
+
+.identity {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  gap: 2px;
+}
+
+.khoshhachi a.kicker {
+  display: inline-block;
+  margin: 0;
+  color: var(--quiet);
+  font-family: Outfit, "Segoe UI", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.wordmark {
+  margin: 6px 0 0;
+  color: var(--ink);
+  font-family: var(--font-naskh), "Noto Naskh Arabic", serif;
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.35;
+  border-bottom: 2px solid var(--accent);
+  width: fit-content;
+}
+
+.latin,
+.bundle {
+  margin: 4px 0 0;
+  color: var(--quiet);
+  font-family: Outfit, "Segoe UI", sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.bundle {
+  font-size: 0.82rem;
+  letter-spacing: 0.01em;
+}
+
+.lang {
+  display: flex;
+  flex: none;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.lang button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--stroke);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.lang button[data-set-lang="ar"] {
+  font-family: var(--font-naskh), "Noto Naskh Arabic", serif;
+}
+
+.lang button[data-set-lang="en"] {
+  font-family: Outfit, "Segoe UI", sans-serif;
+}
+
+.lang button[aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
+.pages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  padding: 4px 0 8px;
+}
+
+.khoshhachi .pages a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  border-bottom: 2px solid transparent;
+  color: var(--ink);
+  font-family: var(--font-naskh), Outfit, "Noto Naskh Arabic", sans-serif;
+  font-size: 0.98rem;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.pages a[aria-current="page"] {
+  border-bottom-color: var(--ink);
+  font-weight: 700;
+}
+
+.khoshhachi .pages a:hover {
+  border-bottom-color: var(--ink);
+  background: transparent;
+}
+
+.khoshhachi-main {
+  padding: 36px 0 80px;
+}
+
+.khoshhachi[data-lang="en"] :is(h1, h2) {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.khoshhachi h1,
+.khoshhachi h2 {
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+.khoshhachi[data-lang="ar"] :is(h1, h2) {
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.55;
+}
+
+.khoshhachi h1 {
+  margin: 0 0 0.7em;
+  font-size: clamp(2rem, 4.4vw, 3.15rem);
+}
+
+.khoshhachi h2 {
+  margin: 1.7em 0 0.45em;
+  padding-inline-start: 12px;
+  border-inline-start: 3px solid var(--accent);
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+}
+
+.khoshhachi p,
+.khoshhachi li {
+  color: var(--body);
+}
+
+.khoshhachi .copy p,
+.mail-line {
+  margin: 0 0 1em;
+}
+
+.latin-fact {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: left;
+}
+
+.khoshhachi ul {
+  margin: 0.4em 0 1.1em;
+  padding-inline-start: 1.3em;
+}
+
+.khoshhachi li {
+  margin: 0.35em 0;
+  padding-inline-start: 0.2em;
+}
+
+.khoshhachi li::marker {
+  color: var(--ink);
+}
+
+.khoshhachi a {
+  color: var(--ink);
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  overflow-wrap: anywhere;
+}
+
+.khoshhachi a:hover {
+  background: var(--wash);
+}
+
+.table-scroll {
+  margin: 1.1rem 0 1.4rem;
+  overflow-x: auto;
+  border: 1px solid var(--stroke);
+  background: var(--paper);
+}
+
+.khoshhachi table {
+  width: 100%;
+  min-width: 36rem;
+  border-collapse: collapse;
+}
+
+.khoshhachi caption {
+  padding: 12px 14px;
+  caption-side: top;
+  color: var(--ink);
+  font-weight: 700;
+  text-align: start;
+}
+
+.khoshhachi th,
+.khoshhachi td {
+  padding: 12px 14px;
+  border-top: 1px solid var(--line);
+  color: var(--body);
+  font-size: 0.98rem;
+  line-height: 1.6;
+  text-align: start;
+  vertical-align: top;
+}
+
+.khoshhachi th {
+  background: var(--wash);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.khoshhachi footer {
+  margin-top: 2.4rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.khoshhachi footer p {
+  margin: 0 0 0.55rem;
+}
+
+.khoshhachi form {
+  display: grid;
+  gap: 18px;
+  margin-top: 8px;
+}
+
+.khoshhachi form label {
+  display: grid;
+  gap: 8px;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.khoshhachi form label.check {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-weight: 400;
+}
+
+.khoshhachi input,
+.khoshhachi textarea {
+  width: 100%;
+  border: 1px solid var(--stroke);
+  border-radius: 2px;
+  background: #f7f4ee;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.5;
+  padding: 12px 14px;
+}
+
+.khoshhachi textarea {
+  min-height: 7rem;
+  resize: vertical;
+}
+
+.khoshhachi input:hover,
+.khoshhachi textarea:hover {
+  border-color: var(--ink);
+}
+
+.khoshhachi input:-webkit-autofill,
+.khoshhachi textarea:-webkit-autofill {
+  -webkit-text-fill-color: var(--ink);
+  caret-color: var(--ink);
+  box-shadow: 0 0 0 1000px #f7f4ee inset;
+}
+
+.khoshhachi .check input {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.25rem;
+  accent-color: var(--ink);
+  padding: 0;
+}
+
+.khoshhachi button.primary {
+  justify-self: start;
+  min-height: 48px;
+  padding: 12px 18px;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background: var(--ink);
+  color: var(--paper);
+  font: inherit;
+  font-size: 1rem;
+}
+
+.khoshhachi button.primary:hover {
+  background: #2a2b28;
+}
+
+.khoshhachi button.primary:disabled {
+  cursor: wait;
+}
+
+.khoshhachi #form-status {
+  min-height: 1.5em;
+  margin: 0;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.mail-line {
+  margin-top: 8px;
+}
+
+@media (max-width: 640px) {
+  .khoshhachi-bar,
+  .khoshhachi-main {
+    width: min(var(--measure), calc(100% - 32px));
+  }
+
+  .top-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .lang {
+    width: 100%;
+  }
+
+  .lang button {
+    flex: 1;
+  }
+
+  .khoshhachi h1 {
+    font-size: 2rem;
+  }
+
+  .khoshhachi th,
+  .khoshhachi td {
+    padding: 10px 12px;
+  }
+}
+
+@media print {
+  .khoshhachi-top {
+    position: static;
+  }
+
+  .skip,
+  .lang {
+    display: none !important;
+  }
+
+  .khoshhachi a {
+    text-decoration: underline;
+  }
+}
