@@ -1,5 +1,5 @@
 import { brand } from "./brand";
-import { CanonicalLink, FactTable, MailLink } from "./links";
+import { ArabicEffectiveDate, CanonicalLink, FactTable, MailLink } from "./links";
 
 const deletePath = "/khoshhachi/delete-account";
 
@@ -7,16 +7,18 @@ export function PrivacyAr() {
   return (
     <article className="copy copy-ar" lang="ar" dir="rtl">
       <h1>سياسة خصوصية {brand.displayNameAr}</h1>
-      <p>تاريخ السريان: يُحدَّد عند الاعتماد. الناشر:</p>
+      <p>
+        تاريخ السريان: <ArabicEffectiveDate />. الناشر {brand.companyName}، وهي شركة ذات مسؤولية محدودة في كاليفورنيا.
+      </p>
       <p dir="ltr" className="latin-fact">
-        {`${brand.companyName}, ${brand.address}, United States.`}
+        {`${brand.companyName}, a California LLC, ${brand.address}, United States.`}
       </p>
       <p>للتواصل:</p>
       <p dir="ltr" className="latin-fact">
         <MailLink />
       </p>
       <p>
-        توضح هذه السياسة ما نجمعه، ولماذا، ومع من نشاركه، وكيف تحذفه. إذا اختلفت النسختان العربية والإنجليزية فالنسخة التي يعتمدها المحامي عند النشر هي التي تسري. هذه المسودة لا تحسم ذلك بعد.
+        توضح هذه السياسة ما نجمعه، ولماذا، ومع من نشاركه، وكيف تحذفه. النسخة العربية في هذه الصفحة ترجمة مرافقة للنسخة الإنجليزية، لصالح {brand.companyName}، وهي شركة ذات مسؤولية محدودة في كاليفورنيا. إذا تعارضت النسختان فالنسخة الإنجليزية هي التي تسري.
       </p>
       <h2>1. من يستخدم التطبيق</h2>
       <p>
@@ -44,12 +46,12 @@ export function PrivacyAr() {
         columns={["الجهة", "ما تستلمه", "الغرض"]}
         rows={[
           [
-            "مزود المحادثة، والمخطط حالياً هو Google Gemini API أو بديل يُعتمد قبل الإطلاق",
+            "مزود المحادثة: Google Gemini API، أو بديل نذكره في تحديث لهذه السياسة",
             "صوت و/أو نص، وسياق الدرس",
             "فهم الكلام وردود المعلم",
           ],
           [
-            "مزود النطق، والمخطط حالياً هو Microsoft Azure AI Speech",
+            "مزود النطق: Microsoft Azure AI Speech",
             "الصوت والنص المرجعي",
             "تحويل الكلام إلى نص، وتقييم النطق، وتحويل النص إلى كلام",
           ],
@@ -60,15 +62,15 @@ export function PrivacyAr() {
           ],
           ["Apple / Google", "معلومات الشراء", "الفوترة"],
           [
-            "مزود الاستضافة الذي يُعتمد قبل الإطلاق",
+            "مزود الاستضافة الذي نخزّن لديه الحساب",
             "بيانات الحساب والتعلم",
             "تخزين الحساب",
           ],
-          ["مزود أعطال يُعتمد قبل الإطلاق", "بيانات تشخيص", "تقارير الأعطال"],
+          ["مزود تقارير الأعطال", "بيانات تشخيص", "تقارير الأعطال"],
         ]}
       />
       <p>
-        لا نستخدم طبقات مجانية تسمح للمزود بتدريب نماذجه على محتواك أو بمراجعة بشرية لمدخلات الصوت الحقيقية. يجب تأكيد ذلك لكل مزود قبل الإطلاق.
+        لا نستخدم طبقات مجانية تسمح للمزود بتدريب نماذجه على محتواك أو بمراجعة بشرية لمدخلات الصوت الحقيقية.
       </p>
       <h2>5. مدة الاحتفاظ</h2>
       <ul>
@@ -86,7 +88,7 @@ export function PrivacyAr() {
       </p>
       <h2>8. النقل الدولي</h2>
       <p>
-        مقرنا الولايات المتحدة، وقد يعالج مزودونا البيانات هناك أو في بلدان أخرى. باستخدام التطبيق من العراق أو الأردن أو الكويت أو السعودية أو غيرها تُنقل بياناتك وتُعالج في تلك البلدان بالضمانات الموضحة هنا. قد تضيف أنظمة حماية البيانات في السعودية والأردن متطلبات إضافية، وهذا يحتاج مراجعة محامٍ.
+        مقرنا الولايات المتحدة، وقد يعالج مزودونا البيانات هناك أو في بلدان أخرى. باستخدام التطبيق من العراق أو الأردن أو الكويت أو السعودية أو غيرها تُنقل بياناتك وتُعالج في تلك البلدان بالضمانات الموضحة هنا. قد تضيف أنظمة حماية البيانات في السعودية والأردن متطلبات إضافية.
       </p>
       <h2>9. الأمان</h2>
       <p>
@@ -117,10 +119,10 @@ export function PrivacyEn() {
     <article className="copy copy-en" lang="en" dir="ltr">
       <h1>{brand.displayNameEn} Privacy Policy</h1>
       <p>
-        Effective date: set when this draft is approved. Published by {brand.companyName}, {brand.address}, United States. Contact: <MailLink />.
+        Effective date: {brand.effectiveDateEn}. Published by {brand.companyName}, a California LLC, {brand.address}, United States. Contact: <MailLink />.
       </p>
       <p>
-        This policy explains what we collect, why, who we share it with, and how you can delete it. An Arabic version is on this page. If the two versions differ, the version counsel approves at publication controls. This draft does not choose that version yet.
+        This policy explains what we collect, why, who we share it with, and how you can delete it. The Arabic version on this page is a translation provided alongside this English version for {brand.companyName}, a California LLC. If the English and Arabic versions conflict, the English version controls.
       </p>
       <h2>1. Who can use the app</h2>
       <p>
@@ -148,12 +150,12 @@ export function PrivacyEn() {
         columns={["Provider", "What it receives", "Purpose"]}
         rows={[
           [
-            "Conversation provider, currently planned as Google Gemini API or a replacement confirmed before launch",
+            "Conversation provider: Google Gemini API, or a replacement named in an update to this policy",
             "Audio and/or transcript, lesson context",
             "Speech understanding and tutor replies",
           ],
           [
-            "Speech provider, currently planned as Microsoft Azure AI Speech",
+            "Speech provider: Microsoft Azure AI Speech",
             "Audio and reference text",
             "Speech to text, pronunciation scoring, text to speech",
           ],
@@ -164,15 +166,15 @@ export function PrivacyEn() {
           ],
           ["Apple / Google", "Purchase information", "Billing"],
           [
-            "Hosting provider, confirmed before launch",
+            "Hosting provider that stores your account",
             "Account and learning data",
             "Storing your account",
           ],
-          ["Crash provider, confirmed before launch", "Diagnostics", "Crash reports"],
+          ["Crash-reporting provider", "Diagnostics", "Crash reports"],
         ]}
       />
       <p>
-        We only use paid or enterprise API tiers whose terms do not let the provider train its models on your content. Free tiers that allow provider use or human review of inputs must not be used with real user audio. Confirm this for each provider before launch.
+        We only use paid or enterprise API tiers whose terms do not let the provider train its models on your content. Free tiers that allow provider use or human review of inputs must not be used with real user audio.
       </p>
       <h2>5. How long we keep it</h2>
       <ul>
@@ -190,7 +192,7 @@ export function PrivacyEn() {
       </p>
       <h2>8. International transfers</h2>
       <p>
-        We are based in the United States and our providers may process data in the US or other countries. By using the app from Iraq, Jordan, Kuwait, Saudi Arabia, or elsewhere, your data will be transferred to and processed in those countries with the safeguards described here. Saudi PDPL and Jordan&apos;s personal data law may add requirements. A lawyer should check that before launch.
+        We are based in the United States and our providers may process data in the US or other countries. By using the app from Iraq, Jordan, Kuwait, Saudi Arabia, or elsewhere, your data will be transferred to and processed in those countries with the safeguards described here. Saudi PDPL and Jordan&apos;s personal data law may add requirements.
       </p>
       <h2>9. Security</h2>
       <p>

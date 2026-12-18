@@ -68,7 +68,9 @@ test("publisher, app, and processor facts stay accurate", () => {
   assert.match(brand, /minimumAge: 18/);
   assert.match(brand, /trialDays: 7/);
   assert.match(brand, /dailyVoiceMinutes: 15/);
-  assert.match(brand, /https:\/\/api\.cyberethos\.org\/v1\/account\/delete-request/);
+  assert.match(brand, /effectiveDateEn: "December 18, 2026"/);
+  assert.match(brand, /effectiveDateAr: "18 ديسمبر 2026"/);
+  assert.doesNotMatch(joined, /api\.cyberethos\.org/);
   assert.match(joined, /Google Gemini API/);
   assert.match(joined, /Microsoft Azure AI Speech/);
   assert.match(joined, /RevenueCat/);
@@ -83,22 +85,51 @@ test("publisher, app, and processor facts stay accurate", () => {
   assert.match(joined, /7-day free trial/);
 });
 
-test("deletion form keeps the review-request behavior", () => {
-  const form = read("src/components/khoshhachi/DeleteAccountForm.tsx");
-  assert.match(form, /event\.preventDefault\(\)/);
-  assert.match(form, /"Content-Type": "application\/json"/);
-  assert.match(form, /confirm: true/);
-  assert.match(form, /أكّد أنك تطلب حذف الحساب\./);
-  assert.match(form, /Confirm that you are requesting account deletion\./);
-  assert.match(form, /وصل طلب الحذف/);
-  assert.match(form, /Your deletion request was received/);
-  assert.match(form, /تعذر إرسال الطلب/);
-  assert.match(form, /The request could not be sent/);
-  assert.match(form, /تعذر الاتصال بالخادم/);
-  assert.match(form, /The server could not be reached/);
-  assert.match(form, /form\.reset\(\)/);
-  assert.match(joined, /لا يحذف الحساب فوراً/);
+test("published policies name the effective date and the controlling English text", () => {
+  assert.match(joined, /December 18, 2026/);
+  assert.match(joined, /18 ديسمبر 2026/);
+  assert.match(joined, /a California LLC/);
+  assert.match(joined, /If the English and Arabic versions conflict, the English version controls/);
+  assert.match(joined, /إذا تعارضت النسختان فالنسخة الإنجليزية هي التي تسري/);
+  assert.doesNotMatch(joined, /set when this draft is approved/);
+  assert.doesNotMatch(joined, /counsel approves/);
+  assert.doesNotMatch(joined, /This draft does not choose/);
+  assert.doesNotMatch(joined, /يُحدَّد عند الاعتماد/);
+  assert.doesNotMatch(joined, /يعتمدها المحامي/);
+  assert.doesNotMatch(joined, /هذه المسودة/);
+  assert.doesNotMatch(joined, /مراجعة محام/);
+  assert.doesNotMatch(joined, /A lawyer should/);
+  assert.doesNotMatch(joined, /before launch/);
+  assert.doesNotMatch(joined, /قبل الإطلاق/);
+});
+
+test("account deletion is an email request, not an API post", () => {
+  const link = read("src/components/khoshhachi/DeleteRequestLink.tsx");
+  const page = read("src/components/khoshhachi/delete-copy.tsx");
+  assert.match(link, /mailto:\$\{brand\.email\}/);
+  assert.match(link, /Khoshhachi account deletion request/);
+  assert.match(link, /طلب حذف حساب خوش حچي/);
+  assert.match(link, /Account email:/);
+  assert.match(link, /بريد الحساب:/);
+  assert.doesNotMatch(link, /fetch\(/);
+  assert.doesNotMatch(page, /fetch\(/);
+  assert.doesNotMatch(joined, /delete-request/);
+  assert.match(page, /How to request deletion/);
+  assert.match(page, /خطوات الطلب/);
+  assert.match(page, /Settings, Account, Delete account/);
+  assert.match(page, /الإعدادات، ثم الحساب، ثم حذف الحساب/);
+  assert.match(page, /within 30 days/);
+  assert.match(page, /within 90 days/);
+  assert.match(page, /خلال 30 يوماً/);
+  assert.match(page, /خلال 90 يوماً/);
+  assert.match(page, /does not cancel/);
+  assert.match(page, /لا يلغي الاشتراك/);
   assert.match(joined, /does not delete an account immediately/);
+  assert.match(joined, /لا نحذف الحساب فوراً/);
+  assert.equal(
+    fs.existsSync(new URL("src/components/khoshhachi/DeleteAccountForm.tsx", root)),
+    false,
+  );
 });
 
 test("language toggle updates lang, dir, and both copies", () => {

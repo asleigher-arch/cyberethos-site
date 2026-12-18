@@ -1,6 +1,17 @@
 import Link from "next/link";
 import { brand, absoluteUrl } from "./brand";
 
+export function ArabicEffectiveDate() {
+  const [day, month, year] = brand.effectiveDateAr.split(" ");
+  return (
+    <span className="date-ltr" dir="rtl">
+      <span>{day}</span>
+      <span lang="ar">{month}</span>
+      <span>{year}</span>
+    </span>
+  );
+}
+
 export function MailLink() {
   return (
     <a href={`mailto:${brand.email}`} dir="ltr">

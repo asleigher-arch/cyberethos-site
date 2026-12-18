@@ -1,5 +1,5 @@
 import { brand } from "./brand";
-import DeleteAccountForm from "./DeleteAccountForm";
+import DeleteRequestLink from "./DeleteRequestLink";
 import { CanonicalLink, MailLink } from "./links";
 
 export function DeleteAr() {
@@ -7,8 +7,20 @@ export function DeleteAr() {
     <article className="copy copy-ar" lang="ar" dir="rtl">
       <h1>طلب حذف حساب {brand.displayNameAr}</h1>
       <p>
-        يمكنك حذف الحساب من التطبيق مباشرة: الإعدادات، ثم الحساب، ثم حذف الحساب. استخدم هذا النموذج إذا لم يعد التطبيق مثبتاً لديك أو إذا طلب منك المتجر رابطاً عاماً.
+        يمكنك حذف الحساب من التطبيق مباشرة، أو إرسال طلب بالبريد إذا لم يعد التطبيق مثبتاً لديك أو إذا طلب المتجر رابطاً عاماً.
       </p>
+      <h2>خطوات الطلب</h2>
+      <ol>
+        <li>
+          من داخل التطبيق: الإعدادات، ثم الحساب، ثم حذف الحساب. هذا الحذف يستخدم الحساب الذي سجّلت الدخول به، وهو أسرع طريق.
+        </li>
+        <li>
+          من الويب: اضغط زر البريد في هذه الصفحة. الرسالة تذهب إلى <MailLink />. اكتب فيها بريد الحساب، ومعرّف الحساب أو الاسم الظاهر، وملاحظة اختيارية إن وجدت.
+        </li>
+        <li>
+          ألغِ اشتراك App Store أو Google Play من إعدادات المتجر. حذف الحساب لا يلغي الاشتراك. ألغِ التجديد من إعدادات اشتراكات Apple أو من مدفوعات واشتراكات Google Play، وإلا فقد تستمر الرسوم.
+        </li>
+      </ol>
       <h2>ماذا يُحذف</h2>
       <ul>
         <li>ملف الحساب: البريد، والاسم الظاهر، ومعرّف تسجيل الدخول، وسنة الميلاد المستخدمة لفحص العمر.</li>
@@ -25,10 +37,7 @@ export function DeleteAr() {
         <li>قد نُبقي سجلات يوجبها القانون، مثل سجلات ضريبية للمشتريات، للمدة التي يفرضها القانون.</li>
       </ul>
       <p>
-        حذف الحساب لا يلغي اشتراكاً نشطاً في App Store أو Google Play. ألغِ التجديد من إعدادات اشتراكات Apple أو من مدفوعات واشتراكات Google Play. وإلا فقد تستمر الرسوم.
-      </p>
-      <p>
-        هذا النموذج يسجّل طلباً للمراجعة. هو لا يحذف الحساب فوراً بمجرد معرفة البريد، حتى لا يستطيع شخص آخر مسح حساب لا يملكه. الحذف الفوري من داخل التطبيق يستخدم حسابك المسجّل دخوله.
+        الرسالة تسجّل طلباً نراجعه. لا نحذف الحساب فوراً بمجرد أن يعرف أحد البريد، حتى لا يمسح شخص حساباً لا يملكه. الحذف من داخل التطبيق يستخدم حسابك المسجّل دخوله.
       </p>
     </article>
   );
@@ -39,8 +48,20 @@ export function DeleteEn() {
     <article className="copy copy-en" lang="en" dir="ltr">
       <h1>Delete your {brand.displayNameEn} account</h1>
       <p>
-        You can delete the account in the app: Settings, Account, Delete account. Use this form if the app is no longer installed, or when a store asks for a public deletion URL.
+        You can delete the account in the app, or email a request if the app is no longer installed or a store asks for a public deletion URL.
       </p>
+      <h2>How to request deletion</h2>
+      <ol>
+        <li>
+          In the app: Settings, Account, Delete account. That uses the signed-in account, and it is the fastest path.
+        </li>
+        <li>
+          On the web: use the email button on this page. The message goes to <MailLink />. Include the account email, the account id or display name, and an optional note.
+        </li>
+        <li>
+          Cancel an App Store or Google Play subscription in the store settings. Deleting the account does not cancel the subscription. Turn off renewal in Apple Subscriptions or in Google Play Payments and subscriptions. Otherwise charges can continue.
+        </li>
+      </ol>
       <h2>What is deleted</h2>
       <ul>
         <li>The account profile: email, display name, sign-in identifier, and the birth year used for the age check.</li>
@@ -57,10 +78,7 @@ export function DeleteEn() {
         <li>We may keep records the law requires, such as tax records of purchases, for the period the law requires.</li>
       </ul>
       <p>
-        Deleting the account does not cancel an active App Store or Google Play subscription. Turn off renewal in Apple Subscriptions or in Google Play Payments and subscriptions. Otherwise charges can continue.
-      </p>
-      <p>
-        This form records a request for review. It does not delete an account immediately just because someone knows the email, so another person cannot wipe an account they do not control. Immediate deletion inside the app uses the signed-in account.
+        The email records a request we review. It does not delete an account immediately just because someone knows the email, so another person cannot wipe an account they do not control. Deletion inside the app uses the signed-in account.
       </p>
     </article>
   );
@@ -71,12 +89,7 @@ export function DeleteAccountBody() {
     <>
       <DeleteAr />
       <DeleteEn />
-      <DeleteAccountForm />
-      <p className="mail-line">
-        <span className="ar-only">أو راسل</span>
-        <span className="en-only">Or email</span>{" "}
-        <MailLink />.
-      </p>
+      <DeleteRequestLink />
       <footer>
         <p>
           <CanonicalLink path="/khoshhachi/privacy" />

@@ -1,4 +1,4 @@
-/** Identity and endpoints from the Khoshhachi branding file. */
+/** Identity from the Khoshhachi branding file. */
 export const brand = {
   displayNameAr: "خوش حچي",
   displayNameEn: "Khoshhachi",
@@ -10,7 +10,8 @@ export const brand = {
   trialDays: 7,
   dailyVoiceMinutes: 15,
   origin: "https://cyberethos.org",
-  apiDeleteUrl: "https://api.cyberethos.org/v1/account/delete-request",
+  effectiveDateEn: "December 18, 2026",
+  effectiveDateAr: "18 ديسمبر 2026",
 } as const;
 
 export const policyPages = [

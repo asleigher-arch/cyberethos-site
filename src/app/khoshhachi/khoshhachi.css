@@ -252,7 +252,17 @@ html:has(.khoshhachi) body {
   text-align: left;
 }
 
-.khoshhachi ul {
+.date-ltr {
+  display: inline-flex;
+  direction: rtl;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 0.35em;
+  unicode-bidi: isolate;
+}
+
+.khoshhachi ul,
+.khoshhachi ol {
   margin: 0.4em 0 1.1em;
   padding-inline-start: 1.3em;
 }
@@ -384,9 +394,14 @@ html:has(.khoshhachi) body {
   padding: 0;
 }
 
-.khoshhachi button.primary {
+.khoshhachi button.primary,
+.khoshhachi a.primary {
   justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   min-height: 48px;
+  margin-top: 8px;
   padding: 12px 18px;
   border: 1px solid var(--ink);
   border-radius: 2px;
@@ -394,10 +409,26 @@ html:has(.khoshhachi) body {
   color: var(--paper);
   font: inherit;
   font-size: 1rem;
+  text-decoration: none;
 }
 
-.khoshhachi button.primary:hover {
+.khoshhachi button.primary:hover,
+.khoshhachi a.primary:hover {
   background: #2a2b28;
+  color: var(--paper);
+}
+
+.delete-actions {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.mail-note {
+  margin: 0;
+  color: var(--quiet);
+  font-size: 0.98rem;
 }
 
 .khoshhachi button.primary:disabled {

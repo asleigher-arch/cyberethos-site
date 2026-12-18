@@ -1,19 +1,19 @@
 import { brand } from "./brand";
-import { CanonicalLink, MailLink } from "./links";
+import { ArabicEffectiveDate, CanonicalLink, MailLink } from "./links";
 
 export function TermsAr() {
   return (
     <article className="copy copy-ar" lang="ar" dir="rtl">
       <h1>شروط استخدام {brand.displayNameAr}</h1>
       <p>
-        تاريخ السريان: يُحدَّد عند الاعتماد. هذه الشروط اتفاق بينك وبين:
+        تاريخ السريان: <ArabicEffectiveDate />. هذه الشروط اتفاق بينك وبين {brand.companyName}، وهي شركة ذات مسؤولية محدودة في كاليفورنيا.
       </p>
       <p dir="ltr" className="latin-fact">
-        {`${brand.companyName}, ${brand.address}, USA, `}
+        {`${brand.companyName}, a California LLC, ${brand.address}, USA, `}
         <MailLink />
       </p>
       <p>
-        بإنشاء حساب أو باستخدام التطبيق فأنت توافق عليها. إذا لم توافق فلا تستخدم التطبيق.
+        بإنشاء حساب أو باستخدام التطبيق فأنت توافق عليها. إذا لم توافق فلا تستخدم التطبيق. النسخة العربية في هذه الصفحة ترجمة مرافقة للنسخة الإنجليزية، لصالح {brand.companyName}، وهي شركة ذات مسؤولية محدودة في كاليفورنيا. إذا تعارضت النسختان فالنسخة الإنجليزية هي التي تسري.
       </p>
       <h2>1. العمر</h2>
       <p>
@@ -82,7 +82,7 @@ export function TermsAr() {
       </p>
       <h2>13. القانون واجب التطبيق</h2>
       <p>
-        تخضع هذه الشروط لقوانين ولاية كاليفورنيا في الولايات المتحدة، إلا حيث يمنحك قانون بلدك حماية لا يجوز التنازل عنها. هذا البند يحتاج مراجعة محامٍ.
+        تخضع هذه الشروط لقوانين ولاية كاليفورنيا في الولايات المتحدة، إلا حيث يمنحك قانون بلدك حماية لا يجوز التنازل عنها.
       </p>
       <h2>14. التواصل</h2>
       <p>
@@ -102,7 +102,7 @@ export function TermsEn() {
     <article className="copy copy-en" lang="en" dir="ltr">
       <h1>{brand.displayNameEn} Terms of Service</h1>
       <p>
-        Effective date: set when this draft is approved. These terms are an agreement between you and {brand.companyName}, {brand.address}, USA, <MailLink />. By creating an account or using the app you agree to them. If you do not agree, do not use the app.
+        Effective date: {brand.effectiveDateEn}. These terms are an agreement between you and {brand.companyName}, a California LLC, {brand.address}, USA, <MailLink />. By creating an account or using the app you agree to them. If you do not agree, do not use the app. The Arabic version on this page is a translation provided alongside this English version for {brand.companyName}, a California LLC. If the English and Arabic versions conflict, the English version controls.
       </p>
       <h2>1. Age</h2>
       <p>
@@ -171,7 +171,7 @@ export function TermsEn() {
       </p>
       <h2>13. Governing law</h2>
       <p>
-        These terms are governed by the laws of the State of California, USA, except where the law of your country gives you protections that cannot be waived. A lawyer should review this clause.
+        These terms are governed by the laws of the State of California, USA, except where the law of your country gives you protections that cannot be waived.
       </p>
       <h2>14. Contact</h2>
       <p>
