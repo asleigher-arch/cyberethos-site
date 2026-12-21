@@ -1,0 +1,193 @@
+export type Lang = "ar" | "en";
+
+export const landingCopy = {
+  ar: {
+    skip: "تخطَّ إلى المحتوى",
+    langGroup: "اللغة",
+    brand: "خوش حچي",
+    brandAria: "خوش حچي، الصفحة الرئيسية",
+    badge: "مدرب محادثة إنجليزي بالذكاء الاصطناعي",
+    headlineLead: "تكلّم إنجليزي",
+    headlineAccent: "بثقة كل يوم",
+    subtitle:
+      "تدرّب بصوتك 5 دقائق يومياً. المدرب يسمعك، يصحّح نطقك كلمة بكلمة، ويشرح لك بالعربية.",
+    englishLine: "Speak English with confidence, every day.",
+    appStoreKicker: "Download on the",
+    appStoreName: "App Store",
+    playKicker: "GET IT ON",
+    playName: "Google Play",
+    comingSoon: "قريباً على المتجر · Coming soon",
+    comingSoonAria: "التطبيق قريباً على المتجر. الروابط تتفعّل بعد موافقة آبل وجوجل.",
+    trialCheck: "تجربة مجانية 7 أيام ثم $9.99 شهرياً أو $59.99 سنوياً",
+    cancelCheck: "إلغاء في أي وقت من إعدادات المتجر",
+    calloutVoiceTitle: "تكلّم بصوتك",
+    calloutVoiceBody: "مو كتابة واختيار فقط",
+    calloutScoreTitle: "تصحيح كلمة بكلمة",
+    calloutScoreBody: "درجة لكل كلمة قبلها",
+    speakingAlt: "شاشة تدريب التحدث في تطبيق خوش حچي",
+    feedbackAlt: "شاشة تصحيح النطق بنسبة 96٪ في تطبيق خوش حچي",
+    pathAlt: "شاشة المسار اليومي في تطبيق خوش حچي",
+    homeAlt: "شاشة هدف اليوم 5 دقائق في تطبيق خوش حچي",
+    featuresKicker: "ماذا تحصل عليه",
+    featuresTitle: "ثلاث أدوات واضحة. بدون حشو.",
+    featuresLead:
+      "التطبيق لتدريب الكلام. تسمع الجملة، تقولها بصوتك، وترى أين أخطأت.",
+    feature1Title: "تدريب التحدث بالصوت",
+    feature1Body:
+      "كل درس يطلب منك أن تتكلم. تضغط الميكروفون، تقول الجملة، والمدرب يرد عليك. الكتابة وحدها لا تكفي إذا هدفك الكلام.",
+    feature2Title: "تصحيح النطق كلمة بكلمة",
+    feature2Body:
+      "بعد كل محاولة ترى درجة عامة ودرجة لكل كلمة: الطلاقة، الدقة، الإيقاع، والاكتمال. النصائح بالعربية حتى تعرف ماذا تصلّح في المحاولة التالية.",
+    feature3Title: "مسار يومي 5 دقائق",
+    feature3Body:
+      "تفتح التطبيق وتعرف ماذا تفعل اليوم. جلسة قصيرة، هدف واضح، ومسار مرتب من الأساسيات إلى المحادثة. خمس دقائق تكفي إذا التزمت بها.",
+    trialKicker: "التجربة المجانية",
+    trialTitle: "7 أيام واضحة. ثم تختار.",
+    trialLead:
+      "التجربة للمشتركين الجدد المؤهلين. أهلية التجربة يقررها آبل أو جوجل. تجربة واحدة للشخص أو للحساب.",
+    day1Title: "اليوم 1",
+    day1Body: "تبدأ التجربة. تستخدم الدروس والتحدث والتصحيح بدون دفع.",
+    day5Title: "اليوم 5",
+    day5Body:
+      "بقي يومان. إذا لا تريد الاشتراك، ألغِ التجديد من إعدادات App Store أو Google Play.",
+    day7Title: "اليوم 7",
+    day7Body:
+      "تنتهي التجربة. إذا لم تلغِ قبل 24 ساعة على الأقل من انتهائها يبدأ الاشتراك وتُحصَّل رسوم الخطة.",
+    pricingKicker: "السعر",
+    pricingTitle: "خطتان. نفس التطبيق.",
+    pricingLead:
+      "السعر يظهر بعملتك في المتجر قبل الشراء وقد يشمل الضريبة. الأرقام هنا للمراجعة بالدولار.",
+    monthlyName: "شهري",
+    monthlyPrice: "$9.99",
+    monthlyPeriod: "كل شهر",
+    monthlyNote: "يتجدد تلقائياً ما لم توقف التجديد قبل 24 ساعة من نهاية الفترة.",
+    yearlyName: "سنوي",
+    yearlyPrice: "$59.99",
+    yearlyPeriod: "كل سنة",
+    yearlyNote: "أوفر من الدفع الشهري. نفس التجربة المجانية إن كنت مؤهلاً.",
+    yearlyBadge: "الأوفر",
+    pricingFine:
+      "الإلغاء من إعدادات حساب المتجر. حذف التطبيق أو الحساب لا يلغي الاشتراك. الدفع عبر آبل أو جوجل. لا نرى رقم بطاقتك.",
+    faqKicker: "أسئلة مباشرة",
+    faqTitle: "قبل ما تنزّل",
+    faq: [
+      {
+        q: "هل يناسب اللهجة العراقية والخليجية؟",
+        a: "التطبيق موجّه لمتعلمي الإنجليزية من العراق والخليج. التمرين إنجليزي منطوق. الشرح والنصائح بالعربية، بأسلوب قريب من المتعلم العراقي والخليجي. المدرب ذكاء اصطناعي وليس معلماً بشرياً، وقد يخطئ أحياناً.",
+      },
+      {
+        q: "كيف تعمل التجربة المجانية والإلغاء؟",
+        a: "المشتركون الجدد المؤهلون يحصلون على 7 أيام. إذا لم تلغِ قبل 24 ساعة على الأقل من نهاية التجربة يبدأ الاشتراك. ألغِ من إعدادات App Store أو Google Play. الإلغاء يوقف التجديد القادم. حذف التطبيق لا يلغي الاشتراك.",
+      },
+      {
+        q: "هل يعمل على آيفون وأندرويد؟",
+        a: "نعم. النسخة الأولى قيد المراجعة في App Store وGoogle Play. الروابط على هذه الصفحة تتفعّل بعد الموافقة. التطبيق للأشخاص 18 عاماً فما فوق.",
+      },
+      {
+        q: "ماذا عن الخصوصية وإذن الميكروفون؟",
+        a: "الميكروفون يُستخدم فقط عندما تتكلم في الدرس. قبل أول إرسال للصوت نطلب إذنك الصريح، ويمكنك سحبه من الإعدادات فتتوقف ميزات التحدث. لا نبيع بياناتك ولا نعرض إعلانات. التفاصيل في سياسة الخصوصية.",
+      },
+    ],
+    privacyLink: "سياسة الخصوصية",
+    termsLink: "الشروط",
+    supportLink: "الدعم",
+    footerCompany: "Cyber Ethos LLC",
+    footerNote: "خوش حچي تطبيق من Cyber Ethos LLC.",
+    footerSupport: "الدعم:",
+  },
+  en: {
+    skip: "Skip to content",
+    langGroup: "Language",
+    brand: "Khoshhachi",
+    brandAria: "Khoshhachi home",
+    badge: "AI English conversation coach",
+    headlineLead: "Speak English",
+    headlineAccent: "with confidence, every day",
+    subtitle:
+      "Train with your voice for 5 minutes a day. The tutor listens, scores your pronunciation word by word, and explains in Arabic.",
+    englishLine: "تكلّم إنجليزي بثقة كل يوم",
+    appStoreKicker: "Download on the",
+    appStoreName: "App Store",
+    playKicker: "GET IT ON",
+    playName: "Google Play",
+    comingSoon: "Coming soon · قريباً على المتجر",
+    comingSoonAria:
+      "The app is coming soon to the stores. Links go live after Apple and Google approve v1.0.",
+    trialCheck: "7-day free trial, then $9.99 a month or $59.99 a year",
+    cancelCheck: "Cancel anytime in your store settings",
+    calloutVoiceTitle: "Speak out loud",
+    calloutVoiceBody: "Voice practice, with typing as backup",
+    calloutScoreTitle: "Word by word scoring",
+    calloutScoreBody: "A score on every word you said",
+    speakingAlt: "Khoshhachi speaking practice screen",
+    feedbackAlt: "Khoshhachi 96 percent word-by-word pronunciation screen",
+    pathAlt: "Khoshhachi daily learning path screen",
+    homeAlt: "Khoshhachi daily 5-minute home screen",
+    featuresKicker: "What you get",
+    featuresTitle: "Three clear tools. No filler.",
+    featuresLead:
+      "This app is for speaking practice. You hear the line, say it out loud, and see exactly where you missed.",
+    feature1Title: "Voice speaking practice",
+    feature1Body:
+      "Every lesson asks you to speak. Tap the microphone, say the line, and the tutor answers. Typing alone will not get you talking.",
+    feature2Title: "Word-by-word pronunciation scoring",
+    feature2Body:
+      "After each try you get an overall score and a score for each word: fluency, accuracy, rhythm, and completeness. Tips are in Arabic so you know what to fix on the next try.",
+    feature3Title: "A daily 5-minute path",
+    feature3Body:
+      "Open the app and you know today's job. A short session, a clear goal, and a path from basics to conversation. Five minutes is enough if you actually do it.",
+    trialKicker: "Free trial",
+    trialTitle: "7 clear days. Then you choose.",
+    trialLead:
+      "The trial is for eligible new subscribers. Apple or Google decides trial eligibility. One trial per person or account.",
+    day1Title: "Day 1",
+    day1Body: "The trial starts. You can use lessons, speaking, and scoring without paying.",
+    day5Title: "Day 5",
+    day5Body:
+      "Two days left. If you do not want to subscribe, turn off renewal in App Store or Google Play settings.",
+    day7Title: "Day 7",
+    day7Body:
+      "The trial ends. If you did not cancel at least 24 hours before it ends, the subscription starts and the plan price is charged.",
+    pricingKicker: "Price",
+    pricingTitle: "Two plans. Same app.",
+    pricingLead:
+      "The store shows the price in your local currency before you buy, and tax may apply. The figures here are the USD review prices.",
+    monthlyName: "Monthly",
+    monthlyPrice: "$9.99",
+    monthlyPeriod: "per month",
+    monthlyNote: "Renews automatically unless you turn off renewal 24 hours before the period ends.",
+    yearlyName: "Yearly",
+    yearlyPrice: "$59.99",
+    yearlyPeriod: "per year",
+    yearlyNote: "Costs less than paying monthly. Same free trial if you are eligible.",
+    yearlyBadge: "Better value",
+    pricingFine:
+      "Cancel in your store account settings. Deleting the app or your account does not cancel the subscription. Apple or Google handles payment. We never see your card number.",
+    faqKicker: "Straight answers",
+    faqTitle: "Before you download",
+    faq: [
+      {
+        q: "Does it work for Iraqi and Gulf learners?",
+        a: "The app is built for English learners from Iraq and the Gulf. Practice is spoken English. Explanations and tips are in Arabic, written in a voice close to Iraqi and Gulf learners. The tutor is AI, not a human teacher, and it can be wrong.",
+      },
+      {
+        q: "How do the 7-day trial and cancellation work?",
+        a: "Eligible new subscribers get 7 days. If you do not cancel at least 24 hours before the trial ends, the subscription starts. Cancel in App Store or Google Play settings. Cancelling stops the next renewal. Deleting the app does not cancel the subscription.",
+      },
+      {
+        q: "Does it run on iPhone and Android?",
+        a: "Yes. Version 1.0 is in review on the App Store and Google Play. The buttons on this page go live after approval. The app is for people aged 18 and older.",
+      },
+      {
+        q: "What about privacy and microphone consent?",
+        a: "The microphone is used when you speak in a lesson. Before the first voice upload we ask for explicit permission, and you can withdraw it in Settings to stop speaking features. We do not sell your data and we do not show ads. Details are in the Privacy Policy.",
+      },
+    ],
+    privacyLink: "Privacy Policy",
+    termsLink: "Terms",
+    supportLink: "Support",
+    footerCompany: "Cyber Ethos LLC",
+    footerNote: "Khoshhachi is an app from Cyber Ethos LLC.",
+    footerSupport: "Support:",
+  },
+} as const;
