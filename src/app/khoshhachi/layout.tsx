@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Cairo, Noto_Naskh_Arabic } from "next/font/google";
+import { Noto_Naskh_Arabic } from "next/font/google";
 import type { ReactNode } from "react";
 import "./khoshhachi.css";
 
@@ -8,13 +8,6 @@ const naskh = Noto_Naskh_Arabic({
   weight: ["400", "500", "600", "700"],
   display: "swap",
   variable: "--font-naskh",
-});
-
-const cairo = Cairo({
-  subsets: ["arabic", "latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  display: "swap",
-  variable: "--font-cairo",
 });
 
 export const metadata: Metadata = {
@@ -29,6 +22,14 @@ export default function KhoshhachiLayout({
   children: ReactNode;
 }) {
   return (
-    <div className={`${naskh.variable} ${cairo.variable}`}>{children}</div>
+    <>
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossOrigin="anonymous"
+      />
+      <div className={`${naskh.variable} khoshhachi-layout`}>{children}</div>
+    </>
   );
 }
