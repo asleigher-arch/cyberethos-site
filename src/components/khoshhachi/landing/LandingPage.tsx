@@ -107,12 +107,14 @@ function StoreButton({
   name,
   kind,
   comingSoonAria,
+  liveAria,
 }: {
   href: string;
   kicker: string;
   name: string;
   kind: "apple" | "play";
   comingSoonAria: string;
+  liveAria?: string;
 }) {
   const inner = (
     <>
@@ -126,7 +128,14 @@ function StoreButton({
 
   if (href) {
     return (
-      <a className="kh-store" href={href} rel="noopener noreferrer" dir="ltr">
+      <a
+        className="kh-store"
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer"
+        dir="ltr"
+        aria-label={liveAria ?? `${kicker} ${name}`}
+      >
         {inner}
       </a>
     );
@@ -159,7 +168,7 @@ export default function LandingPage({
     () => withTracking(GOOGLE_PLAY_URL, query),
     [query],
   );
-  const storesLive = Boolean(APP_STORE_URL || GOOGLE_PLAY_URL);
+  const appStoreLive = Boolean(APP_STORE_URL);
 
   useEffect(() => {
     applyDocumentLang(lang);
@@ -257,9 +266,10 @@ export default function LandingPage({
                       name={t.playName}
                       kind="play"
                       comingSoonAria={t.comingSoonAria}
+                      liveAria={t.playAria}
                     />
                   </div>
-                  {storesLive ? null : <p className="kh-soon">{t.comingSoon}</p>}
+                  {appStoreLive ? null : <p className="kh-soon">{t.comingSoon}</p>}
                 </div>
 
                 <ul className="kh-checks">

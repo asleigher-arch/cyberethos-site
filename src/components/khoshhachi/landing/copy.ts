@@ -14,10 +14,11 @@ export const landingCopy = {
     englishLine: "Speak English with confidence, every day.",
     appStoreKicker: "Download on the",
     appStoreName: "App Store",
-    playKicker: "GET IT ON",
+    playKicker: "حمّل من",
     playName: "Google Play",
-    comingSoon: "قريباً على المتجر · Coming soon",
-    comingSoonAria: "التطبيق قريباً على المتجر. الروابط تتفعّل بعد موافقة آبل وجوجل.",
+    playAria: "حمّل خوش حچي من Google Play",
+    comingSoon: "App Store قريباً · Coming soon",
+    comingSoonAria: "نسخة آيفون قريباً على App Store. الرابط يتفعّل بعد موافقة آبل.",
     trialCheck: "تجربة مجانية 7 أيام ثم $9.99 شهرياً أو $59.99 سنوياً",
     cancelCheck: "إلغاء في أي وقت من إعدادات المتجر",
     calloutVoiceTitle: "تكلّم بصوتك",
@@ -81,7 +82,7 @@ export const landingCopy = {
       },
       {
         q: "هل يعمل على آيفون وأندرويد؟",
-        a: "نعم. النسخة الأولى قيد المراجعة في App Store وGoogle Play. الروابط على هذه الصفحة تتفعّل بعد الموافقة. التطبيق للأشخاص 18 عاماً فما فوق.",
+        a: "نعم. نسخة أندرويد متاحة الآن على Google Play. نسخة آيفون قيد المراجعة في App Store. التطبيق للأشخاص 18 عاماً فما فوق.",
       },
       {
         q: "ماذا عن الخصوصية وإذن الميكروفون؟",
@@ -108,11 +109,12 @@ export const landingCopy = {
     englishLine: "تكلّم إنجليزي بثقة كل يوم",
     appStoreKicker: "Download on the",
     appStoreName: "App Store",
-    playKicker: "GET IT ON",
+    playKicker: "Get it on",
     playName: "Google Play",
-    comingSoon: "Coming soon · قريباً على المتجر",
+    playAria: "Get Khoshhachi on Google Play",
+    comingSoon: "App Store coming soon · قريباً",
     comingSoonAria:
-      "The app is coming soon to the stores. Links go live after Apple and Google approve v1.0.",
+      "The iPhone app is coming soon to the App Store. The link goes live after Apple approves v1.0.",
     trialCheck: "7-day free trial, then $9.99 a month or $59.99 a year",
     cancelCheck: "Cancel anytime in your store settings",
     calloutVoiceTitle: "Speak out loud",
@@ -176,7 +178,7 @@ export const landingCopy = {
       },
       {
         q: "Does it run on iPhone and Android?",
-        a: "Yes. Version 1.0 is in review on the App Store and Google Play. The buttons on this page go live after approval. The app is for people aged 18 and older.",
+        a: "Yes. The Android app is available now on Google Play. The iPhone version is still in review on the App Store. The app is for people aged 18 and older.",
       },
       {
         q: "What about privacy and microphone consent?",
