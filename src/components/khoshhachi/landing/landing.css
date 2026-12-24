@@ -239,7 +239,8 @@ html:has(.kh-landing) body {
   gap: 12px;
 }
 
-.kh-store {
+.kh-store,
+.kh-landing a.kh-store {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -254,6 +255,11 @@ html:has(.kh-landing) body {
 
 .kh-store.is-soon {
   cursor: default;
+}
+
+a.kh-store:hover {
+  background: #1c1c1c;
+  color: #ffffff;
 }
 
 .kh-store-icon {

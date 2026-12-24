@@ -1,9 +1,10 @@
 /**
- * Swap these two values when v1.0 is approved in the stores.
- * Empty string keeps the download buttons in "coming soon" mode.
+ * Empty string keeps that store's download button in "coming soon" mode.
+ * Google Play v1.0 is live. Keep App Store empty until Apple clears review.
  */
 export const APP_STORE_URL = "";
-export const GOOGLE_PLAY_URL = "";
+export const GOOGLE_PLAY_URL =
+  "https://play.google.com/store/apps/details?id=org.cyberethos.khoshhachi";
 
 export const TRACKING_KEYS = [
   "utm_source",
