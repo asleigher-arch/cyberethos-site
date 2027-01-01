@@ -109,23 +109,35 @@ test("account deletion is an email request, not an API post", () => {
   assert.match(link, /mailto:\$\{brand\.email\}/);
   assert.match(link, /Khoshhachi account deletion request/);
   assert.match(link, /طلب حذف حساب خوش حچي/);
-  assert.match(link, /Account email:/);
-  assert.match(link, /بريد الحساب:/);
+  assert.match(link, /The app is no longer installed, or I cannot open it:/);
+  assert.match(link, /التطبيق لم يعد مثبتاً لدي، أو لا أستطيع فتحه:/);
+  assert.doesNotMatch(link, /Account email:/);
+  assert.doesNotMatch(link, /بريد الحساب:/);
   assert.doesNotMatch(link, /fetch\(/);
   assert.doesNotMatch(page, /fetch\(/);
   assert.doesNotMatch(joined, /delete-request/);
   assert.match(page, /How to request deletion/);
   assert.match(page, /خطوات الطلب/);
-  assert.match(page, /Settings, Account, Delete account/);
-  assert.match(page, /الإعدادات، ثم الحساب، ثم حذف الحساب/);
+  assert.match(page, /Progress tab, tap the gear icon, tap Delete account and data/);
+  assert.match(page, /تبويب تقدّمي، ثم أيقونة الترس، ثم حذف الحساب والبيانات/);
   assert.match(page, /within 30 days/);
   assert.match(page, /within 90 days/);
   assert.match(page, /خلال 30 يوماً/);
   assert.match(page, /خلال 90 يوماً/);
   assert.match(page, /does not cancel/);
   assert.match(page, /لا يلغي الاشتراك/);
-  assert.match(joined, /does not delete an account immediately/);
-  assert.match(joined, /لا نحذف الحساب فوراً/);
+  assert.match(joined, /does not delete data immediately/);
+  assert.match(joined, /لا نحذف بيانات فوراً/);
+  assert.doesNotMatch(joined, /signed-in account/);
+  assert.doesNotMatch(joined, /email address, display name, sign-in method, and birth year/);
+  assert.doesNotMatch(joined, /البريد، الاسم الظاهر، طريقة تسجيل الدخول، وسنة الميلاد/);
+  assert.doesNotMatch(joined, /Keep your sign-in secure/);
+  assert.doesNotMatch(joined, /Your account, sign-in, and data deletion/);
+  assert.match(joined, /anonymous identifier/);
+  assert.match(joined, /معرّف مجهول/);
+  assert.match(joined, /Fly\.io/);
+  assert.match(joined, /\$9\.99/);
+  assert.match(joined, /\$59\.99/);
   assert.equal(
     fs.existsSync(new URL("src/components/khoshhachi/DeleteAccountForm.tsx", root)),
     false,

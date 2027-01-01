@@ -10,7 +10,7 @@ export function SupportAr() {
       </p>
       <h2>كيف نساعدك</h2>
       <ul>
-        <li>الحساب وتسجيل الدخول وحذف البيانات.</li>
+        <li>المعرّف المجهول على الجهاز وحذف البيانات. لا يوجد تسجيل دخول ولا بريد حساب.</li>
         <li>
           التجربة المجانية لمدة {brand.trialDays} أيام، والاشتراك الشهري أو السنوي، واستعادة المشتريات.
         </li>
@@ -41,7 +41,7 @@ export function SupportEn() {
       </p>
       <h2>What we can help with</h2>
       <ul>
-        <li>Your account, sign-in, and data deletion.</li>
+        <li>The anonymous identifier on the device, and data deletion. There is no sign-in and no account email.</li>
         <li>
           The {brand.trialDays}-day free trial, monthly or yearly subscription, and restoring purchases.
         </li>

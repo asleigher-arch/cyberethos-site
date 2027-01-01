@@ -13,7 +13,7 @@ export function TermsAr() {
         <MailLink />
       </p>
       <p>
-        بإنشاء حساب أو باستخدام التطبيق فأنت توافق عليها. إذا لم توافق فلا تستخدم التطبيق. النسخة العربية في هذه الصفحة ترجمة مرافقة للنسخة الإنجليزية، لصالح {brand.companyName}، وهي شركة ذات مسؤولية محدودة في كاليفورنيا. إذا تعارضت النسختان فالنسخة الإنجليزية هي التي تسري.
+        بتأكيد أن عمرك {brand.minimumAge} عاماً أو أكثر وباستخدام التطبيق فأنت توافق عليها. إذا لم توافق فلا تستخدم التطبيق. النسخة العربية في هذه الصفحة ترجمة مرافقة للنسخة الإنجليزية، لصالح {brand.companyName}، وهي شركة ذات مسؤولية محدودة في كاليفورنيا. إذا تعارضت النسختان فالنسخة الإنجليزية هي التي تسري.
       </p>
       <h2>1. العمر</h2>
       <p>
@@ -21,21 +21,23 @@ export function TermsAr() {
       </p>
       <h2>2. ما هو التطبيق</h2>
       <p>
-        التطبيق لتدريب التحدث بالإنجليزية مع معلم ذكاء اصطناعي ودروس يومية وملاحظات نطق. المعلم ذكاء اصطناعي وليس معلماً بشرياً. قد تكون إجاباته خاطئة أو ناقصة أو غير طبيعية. التطبيق لممارسة اللغة فقط. مشاهد الصحة والبنك والهجرة والسكن والعمل محادثات تدريبية وليست نصيحة طبية أو قانونية أو هجرية أو مالية. لا نعد بدرجة اختبار أو وظيفة أو تأشيرة.
+        التطبيق لتدريب التحدث بالإنجليزية مع معلم ذكاء اصطناعي ودروس يومية وملاحظات نطق. المعلم ذكاء اصطناعي وليس معلماً بشرياً. قد تكون إجاباته خاطئة أو ناقصة أو غير طبيعية. التطبيق لممارسة اللغة فقط. مشاهد الصحة والبنك والهجرة والسكن والعمل محادثات تدريبية وليست نصيحة طبية أو قانونية أو هجرية أو مالية. لا نعد بدرجة اختبار أو وظيفة أو تأشيرة. لا يوجد محتوى بين المستخدمين ولا دردشة صوتية مفتوحة. لكل رد من الذكاء الاصطناعي زر إبلاغ.
       </p>
       <h2>3. حسابك</h2>
-      <p>حافظ على أمان تسجيل الدخول. أنت مسؤول عن النشاط في حسابك. قدّم معلومات صحيحة.</p>
+      <p>
+        لا يوجد تسجيل دخول ولا بريد ولا كلمة مرور. بعد تأكيد أن عمرك {brand.minimumAge} عاماً أو أكثر يولّد التطبيق معرّفاً مجهولاً على جهازك. أنت مسؤول عن النشاط من هذا الجهاز. أكّد عمرك بصدق.
+      </p>
       <h2>4. الاشتراك والتجربة المجانية</h2>
       <ul>
         <li>
-          يقدّم التطبيق اشتراكاً يتجدد تلقائياً: شهرياً وسنوياً. السعر يظهر بعملتك المحلية في المتجر قبل الشراء وقد يشمل الضريبة. يعرض التطبيق أسعاراً للمراجعة في <bdi dir="ltr">IQ</bdi> و<bdi dir="ltr">JO</bdi> و<bdi dir="ltr">KW</bdi> و<bdi dir="ltr">SA</bdi> و<bdi dir="ltr">US</bdi> إلى أن تعيد ورقة المتجر السعر النهائي.
+          يقدّم التطبيق اشتراكاً يتجدد تلقائياً: شهرياً وسنوياً. السعر يظهر بعملتك المحلية في المتجر قبل الشراء وقد يشمل الضريبة. يعرض التطبيق أسعاراً للمراجعة في <bdi dir="ltr">IQ</bdi> و<bdi dir="ltr">JO</bdi> و<bdi dir="ltr">KW</bdi> و<bdi dir="ltr">SA</bdi> و<bdi dir="ltr">US</bdi> إلى أن تعيد ورقة المتجر السعر النهائي. سعر المراجعة في الولايات المتحدة 9.99 دولاراً شهرياً و59.99 دولاراً سنوياً.
         </li>
         <li>
-          التجربة المجانية: المشتركون الجدد المؤهلون يحصلون على تجربة لمدة {brand.trialDays} أيام. إذا لم تلغِ قبل 24 ساعة على الأقل من انتهائها يبدأ الاشتراك وتُحصَّل رسوم الخطة. أهلية التجربة يقررها Apple أو Google، وتجربة واحدة للشخص أو للحساب.
+          التجربة المجانية: المشتركون الجدد المؤهلون يحصلون على تجربة لمدة {brand.trialDays} أيام. أهلية التجربة يقررها Apple أو Google، وتجربة واحدة للشخص أو للحساب.
         </li>
         <li>الفوترة: تُحصَّل من حساب Apple أو Google Play عند تأكيد الشراء أو عند انتهاء التجربة.</li>
         <li>
-          التجديد التلقائي: يتجدد الاشتراك للمدة نفسها وبالسعر نفسه ما لم يُوقف التجديد قبل 24 ساعة على الأقل من نهاية الفترة الحالية. تُحصَّل رسوم التجديد خلال 24 ساعة قبل نهاية الفترة.
+          التجديد التلقائي: يتجدد الاشتراك للمدة نفسها وبالسعر نفسه ما لم يُوقف التجديد. على أجهزة Apple ألغِ قبل 24 ساعة على الأقل من نهاية التجربة أو الفترة الحالية في اشتراكات حساب Apple. على Google Play ألغِ قبل تاريخ التجديد الظاهر في اشتراكات Google Play.
         </li>
         <li>
           الإلغاء: من إعدادات حساب App Store (على iPhone: الإعدادات، ثم اسمك، ثم الاشتراكات) أو من Google Play (المدفوعات والاشتراكات، ثم الاشتراكات). الإلغاء يوقف التجديدات القادمة وتبقى الفائدة حتى نهاية الفترة المدفوعة. حذف التطبيق أو الحساب لا يلغي الاشتراك.
@@ -50,7 +52,7 @@ export function TermsAr() {
       </ul>
       <h2>5. الاستخدام المقبول</h2>
       <p>
-        توافق على ألا تستخدم التطبيق لمضايقة أحد أو لإنشاء محتوى جنسي أو عنيف أو كراهية أو غير قانوني، وألا تحاول دفع الذكاء الاصطناعي لإنتاج محتوى ضار، وألا تشارك بيانات الآخرين الشخصية، وألا تعكس هندسة الخدمة أو تجمعها أو تثقل عليها، وألا تعيد بيع الوصول، وألا تستخدم التطبيق للقمار أو الرهان أو للتحايل على قيود الشبكة. قد نوقف الحسابات التي تخالف ذلك. يمكنك الإبلاغ عن أي رد يبدو مسيئاً من زر الإبلاغ داخل التطبيق.
+        توافق على ألا تستخدم التطبيق لمضايقة أحد أو لإنشاء محتوى جنسي أو عنيف أو كراهية أو غير قانوني، وألا تحاول دفع الذكاء الاصطناعي لإنتاج محتوى ضار، وألا تشارك بيانات الآخرين الشخصية، وألا تعكس هندسة الخدمة أو تجمعها أو تثقل عليها، وألا تعيد بيع الوصول، وألا تستخدم التطبيق للقمار أو الرهان أو للتحايل على قيود الشبكة. قد نوقف الوصول المرتبط بالمعرّف المجهول إذا خالف ذلك. يمكنك الإبلاغ عن أي رد يبدو مسيئاً من زر الإبلاغ داخل التطبيق.
       </p>
       <h2>6. بيانات الصوت ومزودو الذكاء الاصطناعي</h2>
       <p>
@@ -62,7 +64,7 @@ export function TermsAr() {
       </p>
       <h2>8. حذف الحساب</h2>
       <p>
-        يمكنك حذف الحساب في أي وقت من الإعدادات، أو من <CanonicalLink path="/khoshhachi/delete-account" />.
+        يمكنك حذف الحساب والبيانات في أي وقت من داخل التطبيق: تبويب تقدّمي، ثم أيقونة الترس، ثم حذف الحساب والبيانات، ثم أكّد. أو من <CanonicalLink path="/khoshhachi/delete-account" />. حذف البيانات لا يلغي اشتراك المتجر.
       </p>
       <h2>9. إخلاء المسؤولية</h2>
       <p>
@@ -102,7 +104,7 @@ export function TermsEn() {
     <article className="copy copy-en" lang="en" dir="ltr">
       <h1>{brand.displayNameEn} Terms of Service</h1>
       <p>
-        Effective date: {brand.effectiveDateEn}. These terms are an agreement between you and {brand.companyName}, a California LLC, {brand.address}, USA, <MailLink />. By creating an account or using the app you agree to them. If you do not agree, do not use the app. The Arabic version on this page is a translation provided alongside this English version for {brand.companyName}, a California LLC. If the English and Arabic versions conflict, the English version controls.
+        Effective date: {brand.effectiveDateEn}. These terms are an agreement between you and {brand.companyName}, a California LLC, {brand.address}, USA, <MailLink />. By confirming that you are {brand.minimumAge} or older and using the app you agree to them. If you do not agree, do not use the app. The Arabic version on this page is a translation provided alongside this English version for {brand.companyName}, a California LLC. If the English and Arabic versions conflict, the English version controls.
       </p>
       <h2>1. Age</h2>
       <p>
@@ -110,21 +112,23 @@ export function TermsEn() {
       </p>
       <h2>2. What the app is</h2>
       <p>
-        The app is an English speaking practice app with an AI tutor, daily lessons, and pronunciation feedback. The tutor is artificial intelligence, not a human teacher. Its answers can be wrong, incomplete, or unnatural. The app is for language practice only. Roleplays about health, banking, immigration, housing, or work are practice conversations and are not medical, legal, immigration, or financial advice. We do not promise any test score, job, or visa outcome.
+        The app is an English speaking practice app with an AI tutor, daily lessons, and pronunciation feedback. The tutor is artificial intelligence, not a human teacher. Its answers can be wrong, incomplete, or unnatural. The app is for language practice only. Roleplays about health, banking, immigration, housing, or work are practice conversations and are not medical, legal, immigration, or financial advice. We do not promise any test score, job, or visa outcome. There is no user-to-user content and no open voice chat. Each AI reply has a report button.
       </p>
       <h2>3. Your account</h2>
-      <p>Keep your sign-in secure. You are responsible for activity on your account. Give accurate information.</p>
+      <p>
+        There is no sign-in, email address, or password. After you confirm that you are {brand.minimumAge} or older, the app generates an anonymous identifier on your device. You are responsible for activity from that device. Confirm your age truthfully.
+      </p>
       <h2>4. Subscriptions and the free trial</h2>
       <ul>
         <li>
-          The app offers auto-renewing monthly and yearly subscriptions. The price is shown in your local currency in the store before you buy and may include tax. The app shows review prices for IQ, JO, KW, SA, and US until the store sheet returns the final price.
+          The app offers auto-renewing monthly and yearly subscriptions. The price is shown in your local currency in the store before you buy and may include tax. The app shows review prices for IQ, JO, KW, SA, and US until the store sheet returns the final price. The United States review prices are $9.99 a month and $59.99 a year.
         </li>
         <li>
-          Free trial: eligible new subscribers get a {brand.trialDays}-day free trial. If you do not cancel at least 24 hours before the trial ends, the subscription starts and you are charged the plan price. Trial eligibility is decided by Apple or Google. One trial per person or account.
+          Free trial: eligible new subscribers get a {brand.trialDays}-day free trial. Trial eligibility is decided by Apple or Google. One trial per person or account.
         </li>
         <li>Billing: payment is charged to your Apple Account or Google Play account at confirmation of purchase or when the trial ends.</li>
         <li>
-          Auto-renewal: the subscription renews for the same period and price unless auto-renew is turned off at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the period ends.
+          Auto-renewal: the subscription renews for the same period and price unless auto-renew is turned off. On Apple devices, cancel at least 24 hours before the trial or the current period ends in Apple Account Subscriptions. On Google Play, cancel before the renewal date shown in Play Subscriptions.
         </li>
         <li>
           Cancel: manage or cancel in your App Store account settings (iPhone: Settings, your name, Subscriptions) or in Google Play (Payments and subscriptions, Subscriptions). Cancelling stops future renewals. You keep access until the end of the paid period. Deleting the app or your account does not cancel the subscription.
@@ -139,7 +143,7 @@ export function TermsEn() {
       </ul>
       <h2>5. Acceptable use</h2>
       <p>
-        You agree not to use the app to harass anyone or create sexual, violent, hateful, or illegal content; try to make the AI produce harmful content; share other people&apos;s personal data; reverse engineer, scrape, or overload the service; resell access; or use the app for gambling, betting, or getting around network restrictions. We may suspend accounts that break these rules. You can report an AI reply that seems offensive with the in-app report button.
+        You agree not to use the app to harass anyone or create sexual, violent, hateful, or illegal content; try to make the AI produce harmful content; share other people&apos;s personal data; reverse engineer, scrape, or overload the service; resell access; or use the app for gambling, betting, or getting around network restrictions. We may suspend access tied to the anonymous identifier if these rules are broken. You can report an AI reply that seems offensive with the in-app report button.
       </p>
       <h2>6. Voice data and AI providers</h2>
       <p>
@@ -151,7 +155,7 @@ export function TermsEn() {
       </p>
       <h2>8. Account deletion</h2>
       <p>
-        You can delete your account at any time in Settings, or at <CanonicalLink path="/khoshhachi/delete-account" />.
+        You can delete your account and data at any time in the app: open the Progress tab, tap the gear icon, tap Delete account and data, then confirm. You can also use <CanonicalLink path="/khoshhachi/delete-account" />. Deleting your data does not cancel a store subscription.
       </p>
       <h2>9. Disclaimers</h2>
       <p>

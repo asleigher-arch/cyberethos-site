@@ -7,22 +7,22 @@ const subjects = {
 
 const bodies = {
   ar: [
-    "أرجو حذف حساب خوش حچي والبيانات المرتبطة به.",
+    "أرجو حذف بيانات خوش حچي المرتبطة بجهازي.",
     "",
-    "بريد الحساب:",
-    "معرّف الحساب أو الاسم الظاهر:",
+    "التطبيق لم يعد مثبتاً لدي، أو لا أستطيع فتحه:",
     "ملاحظة اختيارية:",
     "",
     "أفهم أن هذا الطلب لا يلغي اشتراك Apple أو Google Play. سألغي التجديد من إعدادات المتجر إذا كان لدي اشتراك.",
+    "الحذف من داخل التطبيق هو الطريق الذي يمسح المعرّف المجهول على الجهاز. التطبيق لا يعرض هذا المعرّف، ولا يوجد بريد حساب.",
   ].join("\n"),
   en: [
-    "Please delete my Khoshhachi account and the data tied to it.",
+    "Please delete the Khoshhachi data tied to my device.",
     "",
-    "Account email:",
-    "Account id or display name:",
+    "The app is no longer installed, or I cannot open it:",
     "Optional note:",
     "",
     "I understand this request does not cancel an Apple or Google Play subscription. I will turn off renewal in the store settings if I have one.",
+    "Deletion inside the app is the path that clears the anonymous identifier on the device. The app does not show that identifier, and there is no account email.",
   ].join("\n"),
 } as const;
 
