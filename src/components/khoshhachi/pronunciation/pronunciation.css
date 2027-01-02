@@ -1,0 +1,104 @@
+.kh-guide-hero {
+  padding: 36px 36px 32px;
+  border-radius: 36px;
+  background:
+    radial-gradient(circle at 18% 22%, rgba(13, 92, 84, 0.06), transparent 28%),
+    radial-gradient(circle at 82% 78%, rgba(232, 168, 40, 0.08), transparent 26%),
+    var(--mint);
+}
+
+.kh-guide-hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.25;
+  font-weight: 800;
+}
+
+.kh-guide-updated {
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.kh-ph,
+.kh-ltr {
+  unicode-bidi: isolate;
+  direction: ltr;
+  display: inline-block;
+}
+
+.kh-guide-sources a {
+  display: inline-block;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+
+.kh-guide-back {
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.kh-guide-measure {
+  max-width: 46rem;
+}
+
+.kh-guide-measure p,
+.kh-guide-measure li {
+  color: var(--muted);
+}
+
+.kh-guide-measure h2 {
+  margin-bottom: 12px;
+}
+
+.kh-guide-measure h3 {
+  margin: 22px 0 8px;
+  color: var(--navy);
+  font-size: 1.15rem;
+}
+
+.kh-guide-pairs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 20px 0 8px;
+}
+
+.kh-guide-pairs p {
+  margin: 0;
+  padding: 12px 14px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.kh-section-mint .kh-guide-pairs p {
+  background: var(--white);
+}
+
+.kh-guide-practice,
+.kh-guide-features,
+.kh-guide-sources {
+  margin: 12px 0 0;
+  padding-inline-start: 1.2rem;
+  display: grid;
+  gap: 10px;
+}
+
+.kh-guide-features,
+.kh-guide-sources {
+  padding-inline-start: 1.3rem;
+}
+
+@media (max-width: 720px) {
+  .kh-guide-hero {
+    padding: 24px 18px 22px;
+    border-radius: 28px;
+  }
+
+  .kh-guide-pairs {
+    grid-template-columns: 1fr;
+  }
+}

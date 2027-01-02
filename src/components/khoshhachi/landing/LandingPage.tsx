@@ -402,6 +402,17 @@ export default function LandingPage({
           </div>
         </section>
 
+        <section className="kh-section" id="pronunciation-guide">
+          <div className="kh-wrap">
+            <p className="kh-kicker">{t.guideKicker}</p>
+            <h2>{t.guideTitle}</h2>
+            <p className="kh-lead">{t.guideBody}</p>
+            <p className="kh-guide-cta">
+              <Link href="/khoshhachi/pronunciation">{t.guideCta}</Link>
+            </p>
+          </div>
+        </section>
+
         <section className="kh-section kh-section-mint" id="faq">
           <div className="kh-wrap">
             <p className="kh-kicker">{t.faqKicker}</p>
@@ -431,6 +442,7 @@ export default function LandingPage({
             </p>
           </div>
           <nav className="kh-footer-links" aria-label={lang === "ar" ? "روابط قانونية" : "Legal links"}>
+            <Link href="/khoshhachi/pronunciation">{t.guideCta}</Link>
             <Link href="/khoshhachi/privacy">{t.privacyLink}</Link>
             <Link href="/khoshhachi/terms">{t.termsLink}</Link>
             <Link href="/khoshhachi/support">{t.supportLink}</Link>
