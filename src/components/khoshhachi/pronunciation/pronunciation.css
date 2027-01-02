@@ -27,6 +27,12 @@
   display: inline-block;
 }
 
+.kh-guide-sources a {
+  display: inline-block;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+
 .kh-guide-back {
   font-weight: 800;
   text-decoration: none;
