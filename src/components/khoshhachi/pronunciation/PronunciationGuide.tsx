@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect } from "react";
+import { useEffect, type ReactNode } from "react";
 import { brand } from "../brand";
 import { GOOGLE_PLAY_URL } from "../landing/config";
 import "../landing/landing.css";
@@ -10,6 +10,22 @@ import "./pronunciation.css";
 function applyArabicDocument() {
   document.documentElement.lang = "ar";
   document.documentElement.dir = "rtl";
+}
+
+function Ph({ children }: { children: ReactNode }) {
+  return (
+    <span className="kh-ph" lang="en" dir="ltr">
+      {children}
+    </span>
+  );
+}
+
+function Ltr({ children }: { children: ReactNode }) {
+  return (
+    <span className="kh-ltr" lang="en" dir="ltr">
+      {children}
+    </span>
+  );
 }
 
 export default function PronunciationGuide() {
@@ -59,9 +75,9 @@ export default function PronunciationGuide() {
               </h1>
               <p className="kh-sub">
                 كثير من المتعلمين في العراق والخليج يقرأون الإنجليزية زين، وبعدين يوقفون عند الكلام.
-                السبب غالباً مو ضعف المفردات. أصوات مثل /p/ و /v/، وتجميع الصوامت في أول الكلمة، ما
-                تشتغل بنفس طريقة العربية. هذا الدليل يشرح ثلاث صعوبات شائعة، ويعطيك جملاً قصيرة
-                تتدرّب عليها بصوتك.
+                السبب غالباً مو ضعف المفردات. أصوات مثل <Ph>/p/</Ph> و <Ph>/v/</Ph>، وتجميع الصوامت
+                في أول الكلمة، ما تشتغل بنفس طريقة العربية. هذا الدليل يشرح ثلاث صعوبات شائعة،
+                ويعطيك جملاً قصيرة تتدرّب عليها بصوتك.
               </p>
               <p className="kh-guide-updated">آخر تحديث: 2 يناير 2027</p>
             </div>
@@ -73,14 +89,15 @@ export default function PronunciationGuide() {
             <p className="kh-kicker">ليش يصير هذا؟</p>
             <h2>العربية والإنجليزية ما يقسّمون الأصوات بنفس الطريقة</h2>
             <p>
-              العربية الفصحى فيها /b/ وما فيها صوت /p/ كوحدة مستقلة تفرّق المعنى. وفيها /f/، وصوت
-              /v/ يظهر عند بعض المتحدثين في كلمات دخيلة مثل فيديو، لكنه مو حرفاً أصلياً يفرّق بين
-              كلمتين مثل very و ferry. لذلك الأذن والفم يرجعون للصوت الأقرب: /p/ تصير /b/، و /v/
-              تصير /f/.
+              العربية الفصحى فيها <Ph>/b/</Ph> وما فيها صوت <Ph>/p/</Ph> كوحدة مستقلة تفرّق المعنى.
+              وفيها <Ph>/f/</Ph>، وصوت <Ph>/v/</Ph> يظهر عند بعض المتحدثين في كلمات دخيلة مثل فيديو،
+              لكنه مو حرفاً أصلياً يفرّق بين كلمتين مثل very و ferry. لذلك الأذن والفم يرجعون للصوت
+              الأقرب: <Ph>/p/</Ph> تصير <Ph>/b/</Ph>، و <Ph>/v/</Ph> تصير <Ph>/f/</Ph>.
             </p>
             <p>
               دراسة منشورة في Language Teaching Research سنة 2022 حلّلت تسجيلات لمتعلمين عرب
-              متقدمين، ووجدت أن استبدال /p/ بـ /b/ تكرر بوضوح، وأن /v/ في عيّنتهم نُطقت /f/. المصدر:{" "}
+              متقدمين، ووجدت أن استبدال <Ph>/p/</Ph> بـ <Ph>/b/</Ph> تكرر بوضوح، وأن <Ph>/v/</Ph> في
+              عيّنتهم نُطقت <Ph>/f/</Ph>. المصدر:{" "}
               <a
                 href="https://journals.sagepub.com/doi/full/10.1177/1362168820931888"
                 target="_blank"
@@ -111,16 +128,19 @@ export default function PronunciationGuide() {
         <section className="kh-section kh-section-mint" id="pb">
           <div className="kh-wrap kh-guide-measure">
             <p className="kh-kicker">الصعوبة الأولى</p>
-            <h2>/p/ مقابل /b/: park مو bark</h2>
+            <h2>
+              <Ph>/p/</Ph> مقابل <Ph>/b/</Ph>: park مو bark
+            </h2>
             <p>
               إذا قلت park وطلع الصوت مثل bark، فالمستمع الإنجليزي قد يفهم كلمة ثانية. الفرق مو في
-              شكل الشفتين فقط. /b/ فيها اهتزاز في الحلق. /p/ هواء خفيف يطلع من الشفتين بلا اهتزاز.
-              قرّب كفّك من فمك: مع /p/ تحس بهبّة هواء، ومع /b/ الهبّة أضعف والاهتزاز أوضح.
+              شكل الشفتين فقط. <Ph>/b/</Ph> فيها اهتزاز في الحلق. <Ph>/p/</Ph> هواء خفيف يطلع من
+              الشفتين بلا اهتزاز. قرّب كفّك من فمك: مع <Ph>/p/</Ph> تحس بهبّة هواء، ومع <Ph>/b/</Ph>{" "}
+              الهبّة أضعف والاهتزاز أوضح.
             </p>
             <p>
-              في التطبيق، نصيحة اللهجة العراقية تقول: فرّق /p/ عن /b/ بهواء خفيف. ونصيحة اللهجة
-              الخليجية تقول: راقب /p/ حتى لا يصير /b/. الشرح داخل خوش حچي يبقى بالعربية الفصحى،
-              والملاحظة تتبع خلفيتك اللهجية.
+              في التطبيق، نصيحة اللهجة العراقية تقول: فرّق <Ph>/p/</Ph> عن <Ph>/b/</Ph> بهواء خفيف.
+              ونصيحة اللهجة الخليجية تقول: راقب <Ph>/p/</Ph> حتى لا يصير <Ph>/b/</Ph>. الشرح داخل خوش
+              حچي يبقى بالعربية الفصحى، والملاحظة تتبع خلفيتك اللهجية.
             </p>
             <div className="kh-guide-pairs" dir="ltr" lang="en">
               <p>
@@ -139,13 +159,15 @@ export default function PronunciationGuide() {
             <h3>تمرين قصير</h3>
             <ol className="kh-guide-practice">
               <li>
-                قل الكلمتين ورا بعض: <span lang="en" dir="ltr">park, bark, park, bark</span>.
+                قل الكلمتين ورا بعض: <Ltr>park, bark, park, bark</Ltr>.
               </li>
               <li>
                 بعدين الجملة كاملة:{" "}
-                <span lang="en" dir="ltr">Please park the car near the public gate.</span>
+                <Ltr>Please park the car near the public gate.</Ltr>
               </li>
-              <li>سجّل نفسك بالموبايل، واسمع هل public و park طلع فيهن هواء /p/.</li>
+              <li>
+                سجّل نفسك بالموبايل، واسمع هل public و park طلع فيهن هواء <Ph>/p/</Ph>.
+              </li>
             </ol>
           </div>
         </section>
@@ -153,11 +175,14 @@ export default function PronunciationGuide() {
         <section className="kh-section" id="vf">
           <div className="kh-wrap kh-guide-measure">
             <p className="kh-kicker">الصعوبة الثانية</p>
-            <h2>/v/ مقابل /f/: very مو ferry</h2>
+            <h2>
+              <Ph>/v/</Ph> مقابل <Ph>/f/</Ph>: very مو ferry
+            </h2>
             <p>
-              /f/ و /v/ يطلعون من نفس المكان تقريباً: الأسنان العليا على الشفة السفلى. الفرق أن /f/
-              هواء بلا اهتزاز، مثل حرف الفاء. /v/ نفس الوضع مع اهتزاز، أقرب لصوت تشوفه في كلمات مثل
-              فيديو عند بعض اللهجات، لكنه في الإنجليزية يفرّق المعنى.
+              <Ph>/f/</Ph> و <Ph>/v/</Ph> يطلعون من نفس المكان تقريباً: الأسنان العليا على الشفة
+              السفلى. الفرق أن <Ph>/f/</Ph> هواء بلا اهتزاز، مثل حرف الفاء. <Ph>/v/</Ph> نفس الوضع مع
+              اهتزاز، أقرب لصوت تشوفه في كلمات مثل فيديو عند بعض اللهجات، لكنه في الإنجليزية يفرّق
+              المعنى.
             </p>
             <p>
               ضع إصبعين على حلقك. مع very المفروض تحس باهتزاز من أول الصوت. مع ferry الاهتزاز يتأخر
@@ -180,15 +205,15 @@ export default function PronunciationGuide() {
             <h3>تمرين قصير</h3>
             <ol className="kh-guide-practice">
               <li>
-                قل: <span lang="en" dir="ltr">very, ferry, very, ferry</span> مع الإصبع على الحلق.
+                قل: <Ltr>very, ferry, very, ferry</Ltr> مع الإصبع على الحلق.
               </li>
               <li>
                 بعدين:{" "}
-                <span lang="en" dir="ltr">
-                  I have a very important visa appointment on Friday.
-                </span>
+                <Ltr>I have a very important visa appointment on Friday.</Ltr>
               </li>
-              <li>انتبه لكلمات have و very و visa: كلها تحتاج /v/ مهتز.</li>
+              <li>
+                انتبه لكلمات have و very و visa: كلها تحتاج <Ph>/v/</Ph> مهتز.
+              </li>
             </ol>
           </div>
         </section>
@@ -198,14 +223,15 @@ export default function PronunciationGuide() {
             <p className="kh-kicker">الصعوبة الثالثة</p>
             <h2>الصوامت المتجاورة: street مو sitreet</h2>
             <p>
-              في street تجي ثلاثة أصوات ورا بعض قبل الحركة: /s/ ثم /t/ ثم /r/. إذا دخلت حركة قصيرة
-              في الأول، الكلمة تطول وتصير sitreet. المستمع غالباً يفهمك، بس الإيقاع يبان أجنبي، وبعض
-              الكلمات تقترب من كلمة ثانية.
+              في street تجي ثلاثة أصوات ورا بعض قبل الحركة: <Ph>/s/</Ph> ثم <Ph>/t/</Ph> ثم{" "}
+              <Ph>/r/</Ph>. إذا دخلت حركة قصيرة في الأول، الكلمة تطول وتصير sitreet. المستمع غالباً
+              يفهمك، بس الإيقاع يبان أجنبي، وبعض الكلمات تقترب من كلمة ثانية.
             </p>
             <p>
-              الطريقة العملية: ابدأ بـ /s/ وحدها، بعدين ألصق /t/ و /r/ بدون «إ» أو «أ» بينهم. في آخر
-              الكلمة نفس الفكرة: next و asked و months تحتاج الصوامت تلحق بعض، مو next-uh أو ask-ed
-              كمقطعين زايدين إلا إذا كان الفعل الماضي يحتاج /ɪd/ فعلاً مثل wanted.
+              الطريقة العملية: ابدأ بـ <Ph>/s/</Ph> وحدها، بعدين ألصق <Ph>/t/</Ph> و <Ph>/r/</Ph>{" "}
+              بدون «إ» أو «أ» بينهم. في آخر الكلمة نفس الفكرة: next و asked و months تحتاج الصوامت
+              تلحق بعض، مو next-uh أو ask-ed كمقطعين زايدين إلا إذا كان الفعل الماضي يحتاج{" "}
+              <Ph>/ɪd/</Ph> فعلاً مثل wanted.
             </p>
             <div className="kh-guide-pairs" dir="ltr" lang="en">
               <p>
@@ -230,13 +256,14 @@ export default function PronunciationGuide() {
             <h3>تمرين قصير</h3>
             <ol className="kh-guide-practice">
               <li>
-                قل ببطء: <span lang="en" dir="ltr">s, t, r, street</span> بدون حركة بين الصوامت.
+                قل ببطء: <Ltr>s, t, r, street</Ltr> بدون حركة بين الصوامت.
               </li>
               <li>
-                بعدين: <span lang="en" dir="ltr">The next street is straight ahead.</span>
+                بعدين: <Ltr>The next street is straight ahead.</Ltr>
               </li>
               <li>
-                راقب asked: الصوت الأخير /t/ بعد /k/، مو ask-id إلا إذا كنت تقصد مقطعاً زائداً.
+                راقب asked: الصوت الأخير <Ph>/t/</Ph> بعد <Ph>/k/</Ph>، مو ask-id إلا إذا كنت تقصد
+                مقطعاً زائداً.
               </li>
             </ol>
           </div>
@@ -269,8 +296,8 @@ export default function PronunciationGuide() {
               </li>
             </ul>
             <p>
-              نسخة أندرويد متاحة الآن على Google Play. نسخة آيفون قريبًا على آيفون. المدرب ذكاء
-              اصطناعي، وقد يخطئ أحياناً. الدرجة أداة تدريب، مو شهادة مستوى.
+              نسخة أندرويد متاحة الآن على Google Play. قريبًا على آيفون. المدرب ذكاء اصطناعي، وقد
+              يخطئ أحياناً. الدرجة أداة تدريب، مو شهادة مستوى.
             </p>
             <p className="kh-guide-cta">
               <a href={GOOGLE_PLAY_URL} target="_blank" rel="noopener noreferrer">
@@ -292,15 +319,15 @@ export default function PronunciationGuide() {
             <ul className="kh-guide-sources">
               <li>
                 SpeakShark تنشر صفحة بعنوان Best English Speaking App in Saudi Arabia (2026). الصفحة
-                تذكر أن متعلمي العربية يواجهون خلط /p/ و /b/، و /v/ و /f/، وصعوبات الصوامت المتجاورة،
-                وتعرض جدولاً من سبعة تطبيقات وتضع SpeakShark في المرتبة الأولى حسب تقييمها هي. اطّلعنا
-                عليها في 2 يناير 2027:{" "}
+                تذكر أن متعلمي العربية يواجهون خلط <Ph>/p/</Ph> و <Ph>/b/</Ph>، و <Ph>/v/</Ph> و{" "}
+                <Ph>/f/</Ph>، وصعوبات الصوامت المتجاورة، وتعرض جدولاً من سبعة تطبيقات وتضع SpeakShark
+                في المرتبة الأولى حسب تقييمها هي. اطّلعنا عليها في 2 يناير 2027:{" "}
                 <a
                   href="https://speakshark.com/best-english-speaking-app-in-saudi-arabia"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  speakshark.com/best-english-speaking-app-in-saudi-arabia
+                  <Ltr>speakshark.com/best-english-speaking-app-in-saudi-arabia</Ltr>
                 </a>
                 . صفحة مشابهة للكويت موجودة على{" "}
                 <a
@@ -308,7 +335,7 @@ export default function PronunciationGuide() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  speakshark.com/best-english-speaking-app-in-kuwait
+                  <Ltr>speakshark.com/best-english-speaking-app-in-kuwait</Ltr>
                 </a>
                 .
               </li>
@@ -318,7 +345,7 @@ export default function PronunciationGuide() {
                 الواجهة، وخطة مجانية بثلاث جلسات يومياً، وخطة Pro بسعر 10 دولارات شهرياً أو 69 دولاراً
                 سنوياً حسب نص الصفحة:{" "}
                 <a href="https://speakshark.com/faq" target="_blank" rel="noopener noreferrer">
-                  speakshark.com/faq
+                  <Ltr>speakshark.com/faq</Ltr>
                 </a>
                 .
               </li>
@@ -327,7 +354,7 @@ export default function PronunciationGuide() {
                 بالذكاء الاصطناعي، مع ملاحظات فورية على النطق والطلاقة، ومدرّب ثنائي اللغة، وخيارات
                 لكنة منها الأمريكية والبريطانية:{" "}
                 <a href="https://elsaspeak.com/en/home-2/" target="_blank" rel="noopener noreferrer">
-                  elsaspeak.com
+                  <Ltr>elsaspeak.com</Ltr>
                 </a>
                 .
               </li>
@@ -335,7 +362,7 @@ export default function PronunciationGuide() {
                 موقع Cambly، بتاريخ الاطلاع 2 يناير 2027، يصف الخدمة بأنها محادثات مع مدرّسين عبر
                 الإنترنت، في أي وقت، مع تسجيلات الدروس وملاحظات المدرّس في الخطط المعروضة:{" "}
                 <a href="https://www.cambly.com/english" target="_blank" rel="noopener noreferrer">
-                  cambly.com/english
+                  <Ltr>cambly.com/english</Ltr>
                 </a>
                 .
               </li>

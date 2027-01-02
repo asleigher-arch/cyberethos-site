@@ -20,6 +20,13 @@
   font-size: 0.95rem;
 }
 
+.kh-ph,
+.kh-ltr {
+  unicode-bidi: isolate;
+  direction: ltr;
+  display: inline-block;
+}
+
 .kh-guide-back {
   font-weight: 800;
   text-decoration: none;

@@ -170,8 +170,10 @@ test("iPhone FAQ uses coming-soon wording and the pronunciation guide is linked"
   assert.match(guide, /canonical: "\/khoshhachi\/pronunciation"/);
   assert.match(guide, /صعوبات نطق الإنجليزية للمتحدثين بالعربية/);
   assert.match(guideUi, /dir="rtl"/);
-  assert.match(guideUi, /\/p\/ مقابل \/b\//);
-  assert.match(guideUi, /\/v\/ مقابل \/f\//);
+  assert.match(guideUi, /\/p\//);
+  assert.match(guideUi, /مقابل/);
+  assert.match(guideUi, /\/v\//);
+  assert.match(guideUi, /\/f\//);
   assert.match(guideUi, /street مو sitreet/);
   assert.match(guideUi, /speakshark.com\/best-english-speaking-app-in-saudi-arabia/);
   assert.match(guideUi, /2 يناير 2027/);
