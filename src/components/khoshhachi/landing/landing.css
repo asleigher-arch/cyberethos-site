@@ -594,6 +594,27 @@ a.kh-store:hover {
   max-width: 46rem;
 }
 
+.kh-guide-cta {
+  margin: 22px 0 0;
+}
+
+.kh-guide-cta a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--teal);
+  color: var(--white);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.kh-guide-cta a:hover {
+  background: #0a4b45;
+  color: var(--white);
+}
+
 .kh-faq {
   display: grid;
   gap: 12px;

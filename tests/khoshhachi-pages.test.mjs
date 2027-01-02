@@ -34,6 +34,7 @@ test("four clean routes exist and are indexable", () => {
     "src/app/khoshhachi/terms/page.tsx",
     "src/app/khoshhachi/support/page.tsx",
     "src/app/khoshhachi/delete-account/page.tsx",
+    "src/app/khoshhachi/pronunciation/page.tsx",
   ]) {
     assert.equal(fs.existsSync(new URL(route, root)), true, route);
   }
@@ -154,6 +155,28 @@ test("copy has no em dashes and uses the editorial tokens", () => {
   assert.match(css, /--body: #2e2f2c/);
   assert.match(css, /--quiet: #4b4a47/);
   assert.match(css, /--stroke: #75736e/);
+});
+
+test("iPhone FAQ uses coming-soon wording and the pronunciation guide is linked", () => {
+  const copy = read("src/components/khoshhachi/landing/copy.ts");
+  const landing = read("src/components/khoshhachi/landing/LandingPage.tsx");
+  const guide = read("src/app/khoshhachi/pronunciation/page.tsx");
+  const guideUi = read("src/components/khoshhachi/pronunciation/PronunciationGuide.tsx");
+  assert.match(copy, /قريبًا على آيفون/);
+  assert.match(copy, /Coming soon to iPhone/);
+  assert.doesNotMatch(copy, /قيد المراجعة/);
+  assert.doesNotMatch(copy, /still in review/);
+  assert.match(landing, /\/khoshhachi\/pronunciation/);
+  assert.match(guide, /canonical: "\/khoshhachi\/pronunciation"/);
+  assert.match(guide, /صعوبات نطق الإنجليزية للمتحدثين بالعربية/);
+  assert.match(guideUi, /dir="rtl"/);
+  assert.match(guideUi, /\/p\/ مقابل \/b\//);
+  assert.match(guideUi, /\/v\/ مقابل \/f\//);
+  assert.match(guideUi, /street مو sitreet/);
+  assert.match(guideUi, /speakshark.com\/best-english-speaking-app-in-saudi-arabia/);
+  assert.match(guideUi, /2 يناير 2027/);
+  assert.doesNotMatch(joined, /قيد المراجعة/);
+  assert.doesNotMatch(joined, /still in review/);
 });
 
 test("existing public nav and review page are not retargeted", () => {

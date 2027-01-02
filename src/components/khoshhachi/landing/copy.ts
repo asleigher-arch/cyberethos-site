@@ -69,6 +69,11 @@ export const landingCopy = {
     yearlyBadge: "الأوفر",
     pricingFine:
       "الإلغاء من إعدادات حساب المتجر. حذف التطبيق أو الحساب لا يلغي الاشتراك. الدفع عبر آبل أو جوجل. لا نرى رقم بطاقتك.",
+    guideKicker: "دليل نطق",
+    guideTitle: "أصوات إنجليزية تربك المتعلم العربي",
+    guideBody:
+      "إذا قلت park وسمعت bark، أو very وسمعت ferry، فالمشكلة معروفة. الدليل يشرح /p/ و /b/ و /v/ و /f/ والصوامت المتجاورة، بأمثلة وتمارين قصيرة.",
+    guideCta: "اقرأ دليل النطق",
     faqKicker: "أسئلة مباشرة",
     faqTitle: "قبل ما تنزّل",
     faq: [
@@ -82,7 +87,7 @@ export const landingCopy = {
       },
       {
         q: "هل يعمل على آيفون وأندرويد؟",
-        a: "نعم. نسخة أندرويد متاحة الآن على Google Play. نسخة آيفون قيد المراجعة في App Store. التطبيق للأشخاص 18 عاماً فما فوق.",
+        a: "نعم. نسخة أندرويد متاحة الآن على Google Play. نسخة آيفون قريبًا على آيفون. التطبيق للأشخاص 18 عاماً فما فوق.",
       },
       {
         q: "ماذا عن الخصوصية وإذن الميكروفون؟",
@@ -165,6 +170,11 @@ export const landingCopy = {
     yearlyBadge: "Better value",
     pricingFine:
       "Cancel in your store account settings. Deleting the app or your account does not cancel the subscription. Apple or Google handles payment. We never see your card number.",
+    guideKicker: "Pronunciation guide",
+    guideTitle: "English sounds that trip up Arabic speakers",
+    guideBody:
+      "If park comes out as bark, or very as ferry, the pattern is common. The Arabic guide covers /p/ and /b/, /v/ and /f/, and consonant clusters, with short practice lines.",
+    guideCta: "Read the pronunciation guide",
     faqKicker: "Straight answers",
     faqTitle: "Before you download",
     faq: [
@@ -178,7 +188,7 @@ export const landingCopy = {
       },
       {
         q: "Does it run on iPhone and Android?",
-        a: "Yes. The Android app is available now on Google Play. The iPhone version is still in review on the App Store. The app is for people aged 18 and older.",
+        a: "Yes. The Android app is available now on Google Play. Coming soon to iPhone. The app is for people aged 18 and older.",
       },
       {
         q: "What about privacy and microphone consent?",
